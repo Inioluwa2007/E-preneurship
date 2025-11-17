@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="/login.css" />
+  </head>
+  <body>
+    <section id="body">
+      <h1 class="logn">LOGIN</h1>
+      <form method="post" action="/login">
+        <div class="text-out">
+          <label for="text">UserName</label>
+          <input
+            type="text"
+            placeholder="Input Your Username"
+            name="nameOfUser"
+          />
+        </div>
+        <div class="text-out">
+          <label for="text" id="pas"> Password</label>
+          <input
+            type="password"
+            placeholder="Input Your Password"
+            name="password"
+          />
+        </div>
+
+        <div>
+          <button id="sub" type="submit">LOGIN</button>
+        </div>
+      </form>
+      <h3 class="acc">
+        If You Dont Have an account <a href="/signup">SIGNUP</a>
+      </h3>
+    </section>
+  </body>
+</html>

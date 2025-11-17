@@ -1,0 +1,61 @@
+body {
+  margin: 100px 200px 10px 350px;
+}
+
+#body {
+  background-color: rgb(11, 229, 245);
+  padding: 50px;
+  margin-right: 90px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+}
+
+.logn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.text-out {
+  display: flex;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.text-out label {
+  margin-right: 10px;
+  font-size: x-large;
+}
+#pas {
+  margin-left: 8px;
+}
+
+.text-out input {
+  margin-left: 10px;
+  width: 390px;
+  height: 40px;
+  border-radius: 15px;
+  border: 1px white double;
+  padding-left: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+#sub1 {
+  margin-left: 220px;
+  padding: 15px 40px;
+  border-radius: 20px;
+  outline: none;
+  font-size: large;
+}
+
+.acc {
+  margin-left: 80px;
+  margin-top: 25px;
+}
+
+.acc a {
+  color: red;
+}

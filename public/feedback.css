@@ -1,0 +1,156 @@
+#reg1 {
+  text-decoration: none;
+  color: black;
+  font-weight: 700;
+}
+
+header {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: mediumturquoise;
+  margin: 0;
+  border-radius: 15px;
+}
+
+header div img {
+  width: 100px;
+  height: 100px;
+  margin-left: -200px;
+}
+
+.prog {
+  margin-left: -150px;
+}
+
+header div h2 {
+  margin-left: 100px;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.feedbackform {
+  display: flex;
+  flex-direction: column;
+  margin: 20px 30px 20px 40px;
+  padding: 40px;
+  border-radius: 20px;
+  background-color: rgb(238, 236, 236);
+  align-items: center;
+  width: 50vw;
+}
+
+.feedbackform1,
+.feedbackform2,
+.feedbackform3 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 20px 0px;
+  font-size: x-large;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.feedbackform1 input,
+.feedbackform2 input {
+  width: 300px;
+  height: 20px;
+  border-radius: 10px;
+  outline: none;
+  padding: 10px;
+  margin-left: 50px;
+  font-size: large;
+  border: 1px double;
+}
+
+.feedbackform3 input {
+  width: 300px;
+  height: 20px;
+  border-radius: 10px;
+  outline: none;
+  padding: 10px;
+  margin-left: 100px;
+  font-size: large;
+  border: 1px double;
+}
+
+#text {
+  width: 350px;
+  height: 160px;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.feed {
+  border-radius: 30px;
+  padding: 25px 35px;
+  background-color: coral;
+  border: 1px double;
+  margin: 20px 0px;
+  color: antiquewhite;
+  font-size: 20px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: mediumturquoise;
+  margin-top: 10px;
+  padding: 50px 200px;
+}
+
+footer div {
+  display: flex;
+  flex-direction: column;
+}
+
+footer div h4 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer div a {
+  text-decoration: none;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.foot2 {
+  text-decoration: none;
+}
+
+.f1 {
+  color: aliceblue;
+  margin-left: 50px;
+}
+
+.f2 {
+  color: aliceblue;
+  margin-left: 50px;
+}
+
+.f3 {
+  color: aliceblue;
+  margin-left: 50px;
+}
+
+.Link {
+  color: black;
+}
+
+.Links {
+  margin-bottom: 153px;
+}
+
+.Links2 {
+  margin-bottom: 193px;
+}
+
+#hello {
+  display: grid;
+  grid-template: auto;
+}
+
+footer div ul li a {
+  color: black;
+}

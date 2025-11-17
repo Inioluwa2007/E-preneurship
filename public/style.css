@@ -1,0 +1,270 @@
+body {
+  margin: 0px;
+  background-color: bisque;
+  background-image: url(./img/unnamed.png);
+  background-size: cover;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: mediumturquoise;
+  background-image: url(./img/unnamed.png);
+  background-size: contain;
+  margin: 0;
+}
+
+header div img {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+}
+
+#name {
+  padding: 20px 80px;
+
+  background-color: rgba(109, 236, 236, 0.541);
+  background-image: url(./img/unnamed.png);
+  background-size: cover;
+  border: 1px solid rgb(162, 238, 162);
+  color: rgb(23, 24, 24);
+  margin-right: 100px;
+  text-align: center;
+  border-radius: 12px;
+  margin-left: 100px;
+  margin-top: 15px;
+}
+
+.reg {
+  margin-top: -10px;
+  margin-bottom: 50px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 100px;
+  font-weight: bolder;
+  color: rgb(241, 53, 53);
+}
+
+form {
+  text-align: left;
+}
+
+form input {
+  width: 700px;
+  height: 35px;
+  margin-bottom: 30px;
+  border: 1px solid rgb(184, 179, 179);
+  padding: 5px 15px;
+  border-radius: 15px;
+  margin-left: 30px;
+  font-size: large;
+  outline: none;
+}
+
+.text-in label {
+  margin-right: 15px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin-top: -35px;
+}
+
+.text-in {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.drop {
+  margin-bottom: 30px;
+}
+
+.drop label {
+  margin-right: 15px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.drop select {
+  width: 250px;
+  height: 45px;
+  border: 1px solid rgb(161, 159, 159);
+  border-radius: 15px;
+  padding: 10px 10px;
+  font-size: large;
+}
+
+.drop select option {
+  background-color: rgba(215, 249, 250, 0.856);
+  font-size: large;
+}
+
+.drop1 {
+  margin-bottom: 30px;
+  margin-left: 40px;
+}
+
+.drop1 label {
+  margin-right: 15px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.drop1 select {
+  width: 250px;
+  height: 45px;
+  border: 1px solid rgb(161, 159, 159);
+  border-radius: 15px;
+  padding: 10px 10px;
+  font-size: large;
+  margin-left: 50px;
+}
+
+.drop1 select option {
+  background-color: rgba(215, 249, 250, 0.856);
+  font-size: large;
+}
+
+.drop2 {
+  margin-bottom: 30px;
+  margin-left: -50px;
+}
+
+.drop2 label {
+  margin-right: 15px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.drop2 select {
+  width: 250px;
+  height: 45px;
+  border: 1px solid rgb(161, 159, 159);
+  border-radius: 15px;
+  padding: 10px 10px;
+  font-size: large;
+}
+
+.drop2 select option {
+  background-color: rgba(215, 249, 250, 0.856);
+  font-size: large;
+}
+
+#sub {
+  background-color: rgb(138, 248, 215);
+  padding: 20px 70px;
+  border-radius: 15px;
+  outline: none;
+  border: 1px solid rgb(134, 241, 209);
+  font-size: large;
+  margin-left: 400px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(56, 240, 179);
+
+  margin-top: 10px;
+}
+
+footer div {
+  display: flex;
+  flex-direction: column;
+}
+
+#body {
+  background-color: rgb(113, 243, 239);
+  padding: 12px;
+}
+
+.congrat {
+  color: rgb(0, 14, 15);
+  font-size: 100px;
+  margin: 200px 200px 200px 300px;
+}
+
+.spa {
+  color: rgba(4, 75, 63, 0.555);
+  font-size: 40px;
+  margin-left: 100px;
+  padding: 20px 70px;
+  border-top: 1px solid black;
+  border-radius: 1px;
+  /* padding: 40px 100px 5px 100px; */
+}
+
+.spa2 {
+  margin-left: 50px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: mediumturquoise;
+  margin-top: 10px;
+  padding: 50px 200px;
+}
+
+footer div {
+  display: flex;
+  flex-direction: column;
+}
+
+footer div h4 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer div a {
+  text-decoration: none;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.foot2 {
+  text-decoration: none;
+}
+
+.f1 {
+  color: aliceblue;
+  margin-left: 50px;
+}
+
+.f2 {
+  color: aliceblue;
+  margin-left: 50px;
+}
+
+.f3 {
+  color: aliceblue;
+  margin-left: 50px;
+}
+
+.Link {
+  color: black;
+}
+
+.Links {
+  margin-bottom: 153px;
+}
+
+.Links2 {
+  margin-bottom: 193px;
+}
+
+#hello {
+  display: grid;
+  grid-template: auto;
+}
+
+footer div ul li a {
+  color: black;
+}

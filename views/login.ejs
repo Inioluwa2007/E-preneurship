@@ -18,6 +18,14 @@
             name="nameOfUser"
           />
         </div>
+        <% if (typeof vmessage !== 'undefined' && vmessage) { %>
+        <div
+          class="alert <%= (typeof type !== 'undefined' && type === 'error') ? 'alert-danger' : 'alert-success' %>"
+        >
+          <strong><%= vmessage %></strong>
+        </div>
+        <% } %>
+
         <div class="text-out">
           <label for="text" id="pas"> Password</label>
           <input
@@ -26,6 +34,13 @@
             name="password"
           />
         </div>
+        <% if (typeof umessage !== 'undefined' && umessage) { %>
+        <div
+          class="alert <%= (typeof type !== 'undefined' && type === 'error') ? 'alert-danger' : 'alert-success' %>"
+        >
+          <strong><%= umessage %></strong>
+        </div>
+        <% } %>
 
         <div>
           <button id="sub" type="submit">LOGIN</button>

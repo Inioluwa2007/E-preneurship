@@ -53,7 +53,11 @@ app.post("/login", async (req, res) => {
 
     // 1. Check if the user exists
     if (!check) {
-      return res.send("User name not found. Please try again or sign up.");
+      res.render("login", {
+        vmessage: "User name not found. Please try again or sign up.",
+        type: "error",
+      });
+      return;
     }
 
     // 2. Check if the password matches (TEMPORARILY UNSECURE)
@@ -62,11 +66,15 @@ app.post("/login", async (req, res) => {
     if (req.body.password === check.password) {
       res.redirect("/index");
     } else {
-      res.send("Wrong password. Please try again.");
+      res.render("login", {
+        umessage: "Wrong password. Please try again.",
+        type: "error",
+      });
     }
   } catch (error) {
     console.error("Error during login:", error);
     res.status(500).send("An error occurred during login. Please try again.");
+    return;
   }
 });
 
@@ -79,9 +87,12 @@ app.post("/signup", async (req, res) => {
 
   try {
     if (dataTwo.password !== dataTwo.passwordConfirm) {
-      return res.send(
-        "Passwords do not match. Please ensure both passwords are the same."
-      );
+      res.render("signup", {
+        messages:
+          "Passwords do not match. Please ensure both passwords are the same.",
+        type: "error",
+      });
+      return;
     }
 
     const existingUserTwo = await collectionTwo.findOne({
@@ -89,7 +100,11 @@ app.post("/signup", async (req, res) => {
     });
 
     if (existingUserTwo) {
-      res.send("User already exists. Please choose a different user name.");
+      res.render("signup", {
+        message: "User already exists. Please choose a different user name.",
+        type: "error",
+      });
+      return;
     } else {
       const userdataTwo = await collectionTwo.insertMany([dataTwo]);
       console.log(userdataTwo);
@@ -99,6 +114,7 @@ app.post("/signup", async (req, res) => {
     console.error("Error during registration:", error);
 
     res.status(500).send("Error during registration. Please try again.");
+    return;
   }
 });
 

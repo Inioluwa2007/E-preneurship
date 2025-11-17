@@ -27,6 +27,14 @@
             name="password"
           />
         </div>
+        <% if (typeof messages !== 'undefined' && messages) { %>
+        <div
+          class="alert <%= (typeof type !== 'undefined' && type === 'error') ? 'alert-danger' : 'alert-success' %>"
+        >
+          <h6><%= messages %></h6>
+        </div>
+        <% } %>
+
         <div class="text-out">
           <label for="text" id="pas"> Password</label>
           <input
@@ -42,5 +50,13 @@
       </form>
       <h3 class="acc">Already Have An Account <a href="/">LOGIN</a></h3>
     </section>
+
+    <% if (typeof message !== 'undefined' && message) { %>
+    <div
+      class="alert <%= (typeof type !== 'undefined' && type === 'error') ? 'alert-danger' : 'alert-success' %>"
+    >
+      <strong><%= message %></strong>
+    </div>
+    <% } %>
   </body>
 </html>

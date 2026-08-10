@@ -3,7 +3,7 @@
     "bcrypt": "^6.0.0",
     "ejs": "^3.1.10",
     "express": "^5.1.0",
-    "mongoose": "^8.17.1"
+    "mongoose": "^8.24.2"
   },
   "name": "backend-for-enterpre",
   "version": "1.0.0",
@@ -14,5 +14,8 @@
   },
   "author": "afolabi faith",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
